@@ -1,0 +1,1 @@
+## Istotne - gra wymaga biblioteki allegro oraz Addon: font, audio, color, image, truetype, primitive. Projekt został wykonany na podstawie tutorialu space invaders wiszącego na pegazie. 
